@@ -1,0 +1,157 @@
+[
+  {
+    "id": "p_brisanje",
+    "acceptable_articles": ["17", "21"],
+    "paraphrases": [
+      "Klijent trazi da mu obrisem sve podatke. Moram li?",
+      "Ne zelim vise da me firma ima u bazi, mogu li to da trazim?",
+      "kako da me izbrisu odasvud",
+      "zatrazio sam uklanjanje mojih licnih podataka, imaju li obavezu"
+    ]
+  },
+  {
+    "id":"p_trazenje_pristupa",
+    "acceptable_articles": ["15", "20", "6"],
+    "paraphrases": [
+      "Zaposleni hoce da vidi sta imamo o njemu",
+      "Moram li da kazem korisniku sta imamo u bazi o njemu",
+      "Da li moram dati pristup podacima koje cuvam o nekome"
+    ]
+  },
+  {
+    "id":"p_slanje_materijala",
+    "acceptable_articles": ["6", "7", "21"],
+    "paraphrases": [
+      "Da li mogu da saljem reklamne materijale ako korisnici nisu pristali",
+      "Mogu li da posaljem korisniku na mejl promocije ako nije pristao",
+      "Da li moram da trazim pristanak ako cu da saljem newsletter"
+    ]
+  },
+  {
+    "id":"p_trazenje_podataka",
+    "acceptable_articles": ["12", "15"],
+    "paraphrases": [
+      "Korisnik zahteva sve podatke koje cuvam o njemu, moram li dati",
+      "Klijent izricito trazi da mu kazem sta cuvam o njemu, sta da radim",
+      "Da li moram da posaljem koje podatke imam o korisniku ako mi trazi"
+    ]
+  },
+  {
+    "id":"p_trazenje_podataka",
+    "acceptable_articles": ["12", "15"],
+    "paraphrases": [
+      "Korisnik zahteva sve podatke koje cuvam o njemu, moram li dati",
+      "Klijent izricito trazi da mu kazem sta cuvam o njemu, sta da radim",
+      "Da li moram da posaljem koje podatke imam o korisniku ako mi trazi"
+    ]
+  },
+  {
+    "id":"p_naplata_pristupa",
+    "acceptable_articles": ["12", "15"],
+    "paraphrases": [
+      "U kojim situacijama smem da naplati pristup podacima",
+      "Smem li da naplatim korisniku koji hoce da vidi svoje podatke, veliki mi je trosak",
+      "Koliko ce osobu koja trazi pristup podacima od nekog to kostati",
+      "Hocu da vidim koje podatke neka kompanija cuva o meni, da li je to besplatno"
+    ]
+  },
+  {
+    "id":"p_curenje_podataka",
+    "acceptable_articles": ["33", "34"],
+    "paraphrases": [
+      "Neko nam je usao u bazu i ukrao podatke korisnika, sta treba da radim",
+      "Procureli su podaci 3000 korisnika da li treba nesto da uradim",
+      "Da li cu imati probleme ako neko ukrade podatke mojih klijenata"
+    ]
+  },
+  {
+    "id":"p_prenos_podataka",
+    "acceptable_articles": ["44", "45"],
+    "paraphrases": [
+      "Hocu da premestim podatke iz Francuske u SAD, treba li nesto da spremim",
+      "Hocu da podelim svoje podatke sa mojom firmom sestrom u SAD",
+      "Mogu li nesmetano da prenesem podatke iz EU u SAD"
+    ]
+  },
+  {
+    "id":"p_prenos_podataka",
+    "acceptable_articles": ["39", "37", "38"],
+    "paraphrases": [
+      "Sta sve treba da zna sluzbenik za zastitu podataka",
+      "Koja su ovlascenja sluzbenika za zastitu podataka",
+      "Koje su odgovornosti sluzbenika za zastitu podataka"
+    ]
+  },
+  {
+    "id":"p_obim_prikupljanja",
+    "acceptable_articles": ["39", "37", "38"],
+    "paraphrases": [
+      "Mogu li da uzmem vise podataka nego sto moj rad zahteva",
+      "Mogu li da trazim ime majke korisnika za svoju uslugu pruzanja masaze",
+      "Hocu da uzmem od korisnika malo vise podataka, hoce li nesto biti"
+    ]
+  },
+  {
+    "id": "q50",
+    "acceptable_articles": ["17", "21"],
+    "paraphrases": [
+      "Neka klijentkinja traži da joj skroz uklonimo podatke iz sistema, imamo li obavezu da to uradimo?",
+      "Šta da radim ako mi stigne zahtev od korisnika koji želi da se svi njegovi podaci izbrišu?",
+      "Pisala nam je žena i zahteva brisanje svog profila i istorije, jesmo li zakonski dužni da postupimo po tome?"
+    ]
+  },
+  {
+    "id": "q51",
+    "acceptable_articles": ["5"],
+    "paraphrases": [
+      "Postoji li zakonski rok nakon kojeg moram da obrišem informacije o korisnicima?",
+      "Do kada najduže smem da držim lične podatke klijenata u svojoj bazi?",
+      "Koji je vremenski limit za skladištenje i čuvanje korisničkih podataka?"
+    ]
+  },
+  {
+    "id": "q16",
+    "acceptable_articles": ["5", "17"],
+    "paraphrases": [
+      "Ako mi podaci nekog klijenta više ne trebaju za posao, da li je obavezno da ih trajno obrišem?",
+      "Šta raditi sa podacima korisnika kada se svrha zbog koje su uzeti završi?",
+      "Da li smem da zadržim stare podatke u arhivi iako mi više realno ne služe ničemu?"
+    ]
+  },
+  {
+    "id": "q17",
+    "acceptable_articles": ["22", "13", "14"],
+    "paraphrases": [
+      "Moram li negde da naglasim korisnicima da naš sistem automatski donosi odluke o njima bez ljudskog faktora?",
+      "Da li je obavezno obaveštenje ako algoritam samostalno odlučuje o pravima korisnika?",
+      "Ako naš softver sam procenjuje korisnike i donosi odluke, moramo li to transparentno da im kažemo?"
+    ]
+  },
+  {
+    "id": "q18",
+    "acceptable_articles": ["21", "22"],
+    "paraphrases": [
+      "Može li korisnik da nam zabrani da pravimo njegov profil na osnovu ponašanja na sajtu?",
+      "Šta ako se klijent buni protiv automatskog profilisanja i traži da prestanemo sa tim?",
+      "Imaju li ljudi pravo da ulože prigovor na to što analiziramo njihove navike i profilišemo ih?"
+    ]
+  },
+  {
+    "id": "q21",
+    "acceptable_articles": ["28", "29"],
+    "paraphrases": [
+      "Da li nam treba poseban DPA ugovor ako sve podatke klijenata držimo na Google Drive-u ili AWS-u?",
+      "Jesam li u obavezi da potpišem ugovor o obradi podataka sa eksternom cloud firmom?",
+      "Da li je zakonski neophodno imati regulisan odnos sa cloud provajderom koji nam čuva bazu?"
+    ]
+  },
+  {
+    "id": "q22",
+    "acceptable_articles": ["82", "28"],
+    "paraphrases": [
+      "Ko plaća kaznu ili odštetu ako firma kojoj smo poverili podatke na obradu doživi curenje informacija?",
+      "Ako angažovana agencija za knjigovodstvo ili IT napravi propust sa podacima naših klijenata, čija je to krivica?",
+      "Ko snosi pravnu odgovornost u slučaju da moj eksterni obrađivač zabrlja sa ličnim podacima?"
+    ]
+  }
+]

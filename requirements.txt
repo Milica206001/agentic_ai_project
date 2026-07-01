@@ -1,0 +1,12 @@
+#langchain
+#langchain_community
+#langchain_openai
+#langchain_groq
+#python-dotenv
+#langchain_google_genai
+#langchain_tavily
+#langsmith
+langchain_text_splitters 
+sentence_transformers
+langgraph
+pandas

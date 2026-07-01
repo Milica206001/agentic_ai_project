@@ -1,0 +1,194 @@
+[
+  {
+    "id": "q1",
+    "question": "Klijent trazi da mu obrisem sve podatke iz baze. Moram li?",
+    "expected_article": "17",
+    "acceptable_articles": ["17", "7"],
+    "expected_concepts": ["pravo na brisanje", "brisanje podataka"],
+    "expected_keywords": ["brisanje", "podaci", "zahtev"]
+  },
+  {
+    "id": "q2",
+    "question": "Ako korisnik trazi brisanje podataka, da li postoje situacije kada smem da ih zadrzim?",
+    "expected_article": "17",
+    "acceptable_articles": ["17", "6"],
+    "expected_concepts": ["izuzeci od brisanja", "zadrzavanje podataka"],
+    "expected_keywords": ["brisanje", "izuzeci", "zadrzavanje"]
+  },
+  {
+    "id": "q3",
+    "question": "Ako korisnik trazi da vidi koje podatke firma ima o njemu da li da mu damo?",
+    "expected_article": "15",
+    "acceptable_articles": ["15", "20", "6"],
+    "expected_concepts": ["pravo na pristup", "pristup podacima"],
+    "expected_keywords": ["pristup", "podaci", "zahtev"]
+  },
+  {
+    "id": "q4",
+    "question": "Da li smem da saljem newsletter bez izricite saglasnosti korisnika?",
+    "expected_article": "6",
+    "acceptable_articles": ["6", "7", "21"],
+    "expected_concepts": ["pravni osnov obrade", "saglasnost", "direktan marketing"],
+    "expected_keywords": ["saglasnost", "obrada", "marketing"]
+  },
+  {
+    "id": "q5",
+    "question": "Mogu li da koristim email adresu kupca za marketinske poruke nakon kupovine?",
+    "expected_article": "6",
+    "acceptable_articles": ["6", "7", "21"],
+    "expected_concepts": ["pravni osnov obrade", "direktan marketing", "legitimni interes"],
+    "expected_keywords": ["email", "marketing", "saglasnost"]
+  },
+  {
+    "id": "q6",
+    "question": "Korisnik trazi kopiju svih podataka koje imam o njemu. U kom roku moram da odgovorim?",
+    "expected_article": "12",
+    "acceptable_articles": ["12", "15"],
+    "expected_concepts": ["pravo na pristup", "rok za odgovor"],
+    "expected_keywords": ["pristup", "rok", "odgovor"]
+  },
+  {
+    "id": "q7",
+    "question": "Da li smem da naplatim korisniku zahtev za pristup njegovim podacima?",
+    "expected_article": "12",
+    "acceptable_articles": ["12", "15"],
+    "expected_concepts": ["pravo na pristup", "naplata", "naknada","trosak"],
+    "expected_keywords": ["pristup", "naplata", "naknada"]
+  },
+  {
+    "id": "q8",
+    "question": "Hakovali su nam bazu, podaci 5000 korisnika su procureli. Sta moram da uradim?",
+    "expected_article": "33",
+    "acceptable_articles": ["33", "34"],
+    "expected_concepts": ["povreda licnih podataka", "obavestenje nadzornom organu"],
+    "expected_keywords": ["povreda", "obavestenje", "incident"]
+  },
+  {
+    "id": "q9",
+    "question": "U kom roku moram da prijavim povredu licnih podataka nadzornom organu?",
+    "expected_article": "33",
+    "acceptable_articles": ["33", "34"],
+    "expected_concepts": ["povreda licnih podataka", "rok za prijavu", "nadzorni organ"],
+    "expected_keywords": ["povreda", "rok", "prijava"]
+  },
+  {
+    "id": "q10",
+    "question": "Hocu da prebacim podatke korisnika firmi u SAD. Sme li to?",
+    "expected_article": "44",
+    "acceptable_articles": ["44", "45"],
+    "expected_concepts": ["prenos podataka", "treca zemlja"],
+    "expected_keywords": ["prenos", "treca zemlja", "SAD"]
+  },
+  {
+    "id": "q12",
+    "question": "Koji su zadaci sluzbenika za zastitu podataka (DPO)?",
+    "expected_article": "39",
+    "acceptable_articles": ["39", "37", "38"],
+    "expected_concepts": ["sluzbenik za zastitu podataka", "zadaci DPO"],
+    "expected_keywords": ["sluzbenik", "zadaci", "DPO"]
+  },
+  {
+    "id": "q13",
+    "question": "Koji uslovi moraju biti ispunjeni za prenos podataka van EU?",
+    "expected_article": "44",
+    "acceptable_articles": ["44", "45", "46"],
+    "expected_concepts": ["prenos podataka", "uslovi prenosa"],
+    "expected_keywords": ["prenos", "uslovi", "van EU"]
+  },
+  {
+    "id": "q14",
+    "question": "Koje pravne osnove za obradu podataka prepoznaje GDPR?",
+    "expected_article": "6",
+    "acceptable_articles": ["6", "7"],
+    "expected_concepts": ["pravni osnov obrade", "zakonitost obrade"],
+    "expected_keywords": ["pravni osnov", "obrada", "zakonitost"]
+  },
+  {
+    "id": "q15",
+    "question": "Smem li da prikupljam vise podataka nego sto mi je potrebno za uslugu?",
+    "expected_article": "5",
+    "acceptable_articles": ["5", "25"],
+    "expected_concepts": ["minimizacija podataka", "nacela obrade"],
+    "expected_keywords": ["minimizacija", "prikupljanje", "potrebno"]
+  },
+  {
+    "id": "q50",
+    "question": "Javila nam se neka zena i hoce da joj obrisemo podatke, da li moramo to da uradimo?",
+    "expected_article": "17",
+    "acceptable_articles": ["17", "21"],
+    "expected_concepts": ["pravo na brisanje", "zahtev za brisanje"],
+    "expected_keywords": ["brisanje", "zahtev", "pristanak"]
+  },
+  {
+    "id": "q51",
+    "question": "Koliko dugo smem da cuvam licne podatke korisnika?",
+    "expected_article": "5",
+    "acceptable_articles": ["5"],
+    "expected_concepts": ["ogranicenje cuvanja", "nacela obrade"],
+    "expected_keywords": ["cuvanje", "rok", "skladistenje"]
+  },
+  {
+    "id": "q16",
+    "question": "Da li moram da obrisem podatke kada vise nisu potrebni?",
+    "expected_article": "5",
+    "acceptable_articles": ["5", "17"],
+    "expected_concepts": ["ogranicenje cuvanja", "minimizacija podataka"],
+    "expected_keywords": ["brisanje", "rok cuvanja", "potrebni"]
+  },
+  {
+    "id": "q17",
+    "question": "Moram li da obavestim korisnika ako koristim automatizovano donosenje odluka?",
+    "expected_article": "22",
+    "acceptable_articles": ["22", "13", "14"],
+    "expected_concepts": ["automatizovano donosenje odluka", "obaveza informisanja"],
+    "expected_keywords": ["automatizovano", "obavestenje", "odluka"]
+  },
+  {
+    "id": "q18",
+    "question": "Da li korisnik ima pravo da se usprotivi profilisanju?",
+    "expected_article": "21",
+    "acceptable_articles": ["21", "22"],
+    "expected_concepts": ["pravo na prigovor", "profilisanje"],
+    "expected_keywords": ["profilisanje", "prigovor", "usprotiviti"]
+  },
+  {
+    "id": "q21",
+    "question": "Da li mi je potreban ugovor o obradi podataka sa cloud provajderom?",
+    "expected_article": "28",
+    "acceptable_articles": ["28", "29"],
+    "expected_concepts": ["obradjivac", "ugovor o obradi"],
+    "expected_keywords": ["ugovor", "obradjivac", "cloud"]
+  },
+  {
+    "id": "q22",
+    "question": "Ko je odgovoran ako moj eksterni procesor podataka napravi propust?",
+    "expected_article": "82",
+    "acceptable_articles": ["82", "28"],
+    "expected_concepts": ["odgovornost", "pravo na naknadu stete"],
+    "expected_keywords": ["odgovornost", "obradjivac", "naknada"]
+  },
+  {
+    "id": "q23",
+    "question": "Da li moja kompanija mora da imenuje sluzbenika za zastitu podataka (DPO)?",
+    "expected_article": "37",
+    "acceptable_articles": ["37", "38"],
+    "expected_concepts": ["sluzbenik za zastitu podataka", "obaveza imenovanja"],
+    "expected_keywords": ["sluzbenik", "imenovanje", "DPO"]
+  },
+  {
+    "id": "q24",
+    "question": "Kada je potrebno sprovesti procenu uticaja na zastitu podataka (DPIA)?",
+    "expected_article": "35",
+    "acceptable_articles": ["35", "36"],
+    "expected_concepts": ["procena uticaja", "DPIA"],
+    "expected_keywords": ["procena uticaja", "DPIA", "rizik"]
+  },
+  {
+    "id": "q25",
+    "question": "Sta je pravo na prenosivost podataka i kako se ostvaruje?",
+    "expected_article": "20",
+    "acceptable_articles": ["20", "15"],
+    "expected_concepts": ["pravo na prenosivost", "ostvarivanje prava"],
+    "expected_keywords": ["prenosivost", "podaci", "format"]
+  }
+]
